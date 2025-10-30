@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_tme810_FILE /home/mouad-zouhdi/MOBJ/TME8/src/tme810)
+set(__QT_DEPLOY_TARGET_tme810_TYPE EXECUTABLE)
